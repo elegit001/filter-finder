@@ -6,3 +6,4 @@ lg-360-new-house-pfpaba01 | https://www.coupang.com/np/search?q=PFPABA01
 lg-360-smoke-pfpaca01 | https://www.coupang.com/np/search?q=PFPACA01
 xiaomi-smart-air-purifier-4-compact-filter | https://www.coupang.com/np/search?q=AFEP7TFM01
 samsung-clean-station-exhaust-filter-vca-ahf90 | https://www.coupang.com/np/search?q=VCA-AHF90
+lg-water-purifier-virus-clear-filter-agm30063801 | https://www.coupang.com/np/search?q=AGM30063801
