@@ -113,7 +113,9 @@
     "url": "https://www.lge.co.kr/care-accessories/water-purifier/agm30063801"
   },
   "summary": "LG 정수기(WD1xx·WD3xx·WD5xx·WU5xx·WU8xx·WU9xx 계열)용 바이러스 클리어 필터입니다. LG전자 공식몰 케어용품에서 판매합니다.",
-  "related": [],
+  "related": [
+    "lg-heavy-metal-9-filter-agm30040101"
+  ],
   "notes": [
     "공식 페이지 기준 사용 가능 모델은 103개(지역·색상 접미사 포함)입니다. 아래 목록은 점(.) 뒤를 뺀 모델명이니, 내 정수기 라벨의 모델명과 점 앞부분이 글자 하나까지 같은지 확인하세요.",
     "공식 페이지에는 권장 교체 주기와 필터 기능 설명이 적혀 있지 않습니다.",
