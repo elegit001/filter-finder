@@ -8,3 +8,4 @@ xiaomi-smart-air-purifier-4-compact-filter | https://www.coupang.com/np/search?q
 samsung-clean-station-exhaust-filter-vca-ahf90 | https://www.coupang.com/np/search?q=VCA-AHF90
 lg-water-purifier-virus-clear-filter-agm30063801 | https://www.coupang.com/np/search?q=AGM30063801
 lg-heavy-metal-9-filter-agm30040101 | https://www.coupang.com/np/search?q=AGM30040101
+lg-water-purifier-bacteria-multi-filter-agm75450001 | https://www.coupang.com/np/search?q=AGM75450001
