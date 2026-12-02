@@ -9,3 +9,4 @@ samsung-clean-station-exhaust-filter-vca-ahf90 | https://www.coupang.com/np/sear
 lg-water-purifier-virus-clear-filter-agm30063801 | https://www.coupang.com/np/search?q=AGM30063801
 lg-heavy-metal-9-filter-agm30040101 | https://www.coupang.com/np/search?q=AGM30040101
 lg-water-purifier-bacteria-multi-filter-agm75450001 | https://www.coupang.com/np/search?q=AGM75450001
+lg-water-purifier-heavy-metal-9-nipple-filter-agm30115401 | https://www.coupang.com/np/search?q=AGM30115401
