@@ -1,0 +1,33 @@
+{
+  "slug": "lg-water-purifier-ro-membrane-filter-agm75492201",
+  "brand": "LG",
+  "category": "정수기",
+  "name": "LG 정수기 RO 멤브레인 필터",
+  "partNumber": "AGM75492201",
+  "officialCode": "AGM75492201",
+  "priceKRW": 130000,
+  "priceNote": "LG전자 공식몰 정상가 130,000원, 회원할인가 123,500원(회원 전용 할인 6,500원) (확인일 기준)",
+  "interval": null,
+  "models": [
+    "WQD74RJ5"
+  ],
+  "modelsComplete": true,
+  "officialCount": 1,
+  "source": {
+    "name": "LG전자 공식몰 케어용품 페이지",
+    "url": "https://www.lge.co.kr/care-accessories/water-purifier/agm75492201"
+  },
+  "summary": "LG 정수기 WQD74RJ5 모델에 쓰는 RO 멤브레인 필터입니다. LG전자 공식몰 케어용품에서 판매합니다.",
+  "related": [
+    "lg-water-purifier-bacteria-multi-filter-agm75450001",
+    "lg-water-purifier-virus-clear-filter-agm30063801",
+    "lg-heavy-metal-9-filter-agm30040101"
+  ],
+  "notes": [
+    "공식 페이지 기준 사용 가능 모델은 WQD74RJ5(.AKOR) 1개뿐입니다. 내 제품 라벨의 모델명이 글자 하나까지 같은지 확인하세요.",
+    "다른 LG 정수기 필터(바이러스 클리어·중금속9·박테리아 멀티)와는 사용 가능 모델이 다릅니다.",
+    "공식 페이지에는 권장 교체 주기와 필터 기능 설명이 적혀 있지 않습니다.",
+    "공식몰 기준 한 번에 최대 10개까지 구매할 수 있습니다."
+  ],
+  "verified": "2026-12-05"
+}

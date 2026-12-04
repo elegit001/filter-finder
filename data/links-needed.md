@@ -11,3 +11,4 @@ lg-heavy-metal-9-filter-agm30040101 | https://www.coupang.com/np/search?q=AGM300
 lg-water-purifier-bacteria-multi-filter-agm75450001 | https://www.coupang.com/np/search?q=AGM75450001
 lg-water-purifier-heavy-metal-9-nipple-filter-agm30115401 | https://www.coupang.com/np/search?q=AGM30115401
 lg-water-purifier-virus-clear-nipple-filter-agm30115501 | https://www.coupang.com/np/search?q=AGM30115501
+lg-water-purifier-ro-membrane-filter-agm75492201 | https://www.coupang.com/np/search?q=AGM75492201
