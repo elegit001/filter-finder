@@ -14,6 +14,8 @@ const guides = readDir("data/guides");
 const bySlug = Object.fromEntries(filters.map((f) => [f.slug, f]));
 const BRAND_SLUG = { LG: "lg", 삼성: "samsung", 샤오미: "xiaomi", 코웨이: "coway", 위닉스: "winix", 쿠쿠: "cuckoo", 필립스: "philips", 다이슨: "dyson" };
 const brandSlug = (b) => BRAND_SLUG[b] || encodeURIComponent(b.toLowerCase());
+const CATEGORY_SLUG = { 공기청정기: "air-purifier", 정수기: "water-purifier", 청소기: "vacuum", 가습기: "humidifier", 제습기: "dehumidifier", 냉장고: "refrigerator", 전동칫솔: "toothbrush", 면도기: "shaver" };
+const catSlug = (c) => CATEGORY_SLUG[c] || encodeURIComponent(c.toLowerCase());
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const won = (n) => n.toLocaleString("ko-KR") + "원";
@@ -92,7 +94,7 @@ ${c.source ? `<p class="note">출처: <a href="${esc(c.source.url)}" rel="noopen
   const desc = `${f.summary} 공식 자료로 확인한 호환 모델 목록${f.priceKRW ? "과 가격" : ""}을 정리했습니다.`;
   write(p, layout({
     title, desc, pathName: p, jsonld: crumbs([["홈", "/"], [f.brand, `/brand/${brandSlug(f.brand)}/`], [f.name, p]]),
-    body: `<nav class="bc"><a href="/">홈</a> › <a href="/brand/${brandSlug(f.brand)}/">${esc(f.brand)}</a> › ${esc(f.category)}</nav>
+    body: `<nav class="bc"><a href="/">홈</a> › <a href="/brand/${brandSlug(f.brand)}/">${esc(f.brand)}</a> › <a href="/category/${catSlug(f.category)}/">${esc(f.category)}</a></nav>
 <h1>${esc(title)}</h1><p class="lead">${esc(f.summary)}</p>
 <dl class="facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
 ${f.priceNote ? `<p class="note">${esc(f.priceNote)}</p>` : ""}
@@ -146,6 +148,22 @@ for (const b of brands) {
 <ul class="cards">${list.map(card).join("")}</ul>`,
   }));
 }
+// 카테고리 허브: 공기청정기 / 정수기 / 청소기 …, 안에서 브랜드별로 묶음
+const categories = [...new Set(filters.map((f) => f.category))];
+for (const c of categories) {
+  const list = filters.filter((f) => f.category === c);
+  const p = `/category/${catSlug(c)}/`;
+  const nModels = new Set(list.flatMap((f) => f.models)).size;
+  const cBrands = [...new Set(list.map((f) => f.brand))];
+  write(p, layout({
+    title: `${c} 필터 호환표`, desc: `${cBrands.join("·")} ${c} 필터 ${list.length}종과 호환 모델 ${nModels}개를 제조사 공식 자료 기준으로 정리했습니다.`, pathName: p,
+    jsonld: crumbs([["홈", "/"], [c, p]]),
+    body: `<nav class="bc"><a href="/">홈</a> › ${esc(c)}</nav><h1>${esc(c)} 필터 호환표</h1>
+<p class="lead">${esc(c)} 필터 ${list.length}종(${cBrands.map(esc).join("·")}), 호환 모델명 ${nModels}개를 공식 자료 기준으로 모았습니다. 같은 브랜드라도 필터마다 맞는 모델이 다르니, 모델명을 알면 <a href="/">첫 화면 검색</a>이 가장 빠릅니다.</p>
+${cBrands.map((b) => `<h2><a href="/brand/${brandSlug(b)}/">${esc(b)}</a></h2><ul class="cards">${list.filter((f) => f.brand === b).map(card).join("")}</ul>`).join("")}
+<p class="small">다른 종류: ${categories.filter((x) => x !== c).map((x) => `<a href="/category/${catSlug(x)}/">${esc(x)}</a>`).join(" · ")}</p>`,
+  }));
+}
 const recent = [...filters].sort((a, b) => (b.verified || "").localeCompare(a.verified || "")).slice(0, 5);
 write("/", layout({
   title: cfg.siteName, desc: `${cfg.tagline}. 제조사 공식 자료로 확인한 호환 모델 목록과 가격을 정리합니다.`, pathName: "/",
@@ -154,6 +172,7 @@ write("/", layout({
 <input id="q" type="search" placeholder="모델명 입력" autocomplete="off" aria-label="모델명 검색">
 <div id="res" aria-live="polite"></div>
 <p class="small">모델명을 모르겠다면 <a href="/guide/find-model-number/">모델명 찾는 법</a>을 보세요.</p></section>
+<nav class="cats" aria-label="종류별 보기">${categories.map((c) => `<a href="/category/${catSlug(c)}/">${esc(c)} <span>${filters.filter((f) => f.category === c).length}</span></a>`).join("")}</nav>
 <h2>최근 추가·확인한 필터</h2><ul class="cards">${recent.map(card).join("")}</ul>
 ${brands.map((b) => `<h2><a href="/brand/${brandSlug(b)}/">${esc(b)}</a></h2><ul class="cards">${filters.filter((f) => f.brand === b).map(card).join("")}</ul>`).join("")}
 <h2>가이드</h2><ul class="cards">${guides.map((g) => `<li><a href="/guide/${g.slug}/"><strong>${esc(g.title)}</strong></a></li>`).join("")}</ul>
@@ -163,7 +182,7 @@ ${brands.map((b) => `<h2><a href="/brand/${brandSlug(b)}/">${esc(b)}</a></h2><ul
 // 404, sitemap, robots
 fs.writeFileSync(path.join(out, "404.html"), fix(layout({ title: "페이지를 찾을 수 없어요", desc: "", pathName: "/404.html", body: `<h1>페이지를 찾을 수 없어요</h1><p><a href="/">처음으로 돌아가서</a> 모델명으로 검색해 보세요.</p>` })));
 const latest = recent[0]?.verified;
-const pages = [["/", latest], ["/about/"], ...brands.map((b) => [`/brand/${brandSlug(b)}/`, latest]), ...filters.map((f) => [`/filter/${f.slug}/`, f.verified]), ...guides.map((g) => [`/guide/${g.slug}/`, g.verified])];
+const pages = [["/", latest], ["/about/"], ...brands.map((b) => [`/brand/${brandSlug(b)}/`, latest]), ...categories.map((c) => [`/category/${catSlug(c)}/`, latest]), ...filters.map((f) => [`/filter/${f.slug}/`, f.verified]), ...guides.map((g) => [`/guide/${g.slug}/`, g.verified])];
 fs.writeFileSync(path.join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map(([p, d]) => `<url><loc>${url(p)}</loc>${d ? `<lastmod>${d}</lastmod>` : ""}</url>`).join("")}</urlset>\n`);
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${url("/sitemap.xml")}\n`);
 if (cfg.baseUrl && !cfg.baseUrl.includes("example.com")) {
