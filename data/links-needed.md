@@ -14,3 +14,4 @@ lg-water-purifier-virus-clear-nipple-filter-agm30115501 | https://www.coupang.co
 lg-water-purifier-ro-membrane-filter-agm75492201 | https://www.coupang.com/np/search?q=AGM75492201
 samsung-jet-exhaust-filter-dj97-02641a | https://www.coupang.com/np/search?q=DJ97-02641A
 samsung-bluesky-7000-cfx-c100d | https://www.coupang.com/np/search?q=CFX-C100D
+lg-water-purifier-precarbon-composite-filter-agm74129001 | https://www.coupang.com/np/search?q=AGM74129001
