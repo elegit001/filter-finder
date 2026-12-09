@@ -15,3 +15,4 @@ lg-water-purifier-ro-membrane-filter-agm75492201 | https://www.coupang.com/np/se
 samsung-jet-exhaust-filter-dj97-02641a | https://www.coupang.com/np/search?q=DJ97-02641A
 samsung-bluesky-7000-cfx-c100d | https://www.coupang.com/np/search?q=CFX-C100D
 lg-water-purifier-precarbon-composite-filter-agm74129001 | https://www.coupang.com/np/search?q=AGM74129001
+lg-heavy-metal-7-filter-agm75449901 | https://www.coupang.com/np/search?q=AGM75449901
