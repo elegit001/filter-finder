@@ -1,0 +1,44 @@
+{
+  "slug": "lg-water-purifier-uf-composite-filter-agm74129101",
+  "brand": "LG",
+  "category": "정수기",
+  "name": "LG 정수기 UF 컴퍼지트 필터",
+  "partNumber": "AGM74129101",
+  "officialCode": "AGM74129101",
+  "priceKRW": 67500,
+  "priceNote": "LG전자 공식몰 정상가 67,500원, 회원할인가 64,100원(회원 전용 할인 3,400원) (확인일 기준)",
+  "interval": null,
+  "models": [
+    "WAD31UG1",
+    "WAD31UG1R",
+    "WAD31UG3R",
+    "WAD31UR1",
+    "WAD31UR1R",
+    "WAD31UR3R",
+    "WAD34UA1R",
+    "WAD34UB1R",
+    "WAD34UW1R",
+    "WD200DR",
+    "WJD31UG1R",
+    "WJD31UR1R"
+  ],
+  "modelsComplete": true,
+  "officialCount": 14,
+  "source": {
+    "name": "LG전자 공식몰 케어용품 페이지",
+    "url": "https://www.lge.co.kr/care-accessories/water-purifier/agm74129101"
+  },
+  "summary": "LG 정수기 WAD31·WAD34·WD200D·WJD31 계열에 쓰는 UF 컴퍼지트 필터입니다. LG전자 공식몰 케어용품에서 판매합니다.",
+  "related": [
+    "lg-water-purifier-precarbon-composite-filter-agm74129001",
+    "lg-water-purifier-ro-membrane-filter-agm75492201",
+    "lg-water-purifier-bacteria-multi-filter-agm75450001"
+  ],
+  "notes": [
+    "공식 페이지 기준 사용 가능 모델은 14개입니다. 아래 목록은 점(.) 뒤 접미사(.AKOR, .BKOR)를 뺀 모델명 12개이니, 내 제품 라벨의 모델명과 점 앞부분이 글자 하나까지 같은지 확인하세요.",
+    "같은 WAD31·WAD34·WD200D·WJD31 계열에 쓰는 프리카본 복합 필터(AGM74129001)와 사용 가능 모델 8개가 겹칩니다. 다만 WAD31UG1·WAD31UG1R·WAD31UR1·WAD31UR1R은 이 필터 목록에만 있으니 모델명을 꼭 확인하세요.",
+    "공식 페이지에는 권장 교체 주기와 필터 기능 설명이 적혀 있지 않습니다.",
+    "공식몰 기준 한 번에 최대 10개까지 구매할 수 있습니다."
+  ],
+  "verified": "2026-12-11"
+}
