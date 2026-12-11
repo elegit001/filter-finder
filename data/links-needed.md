@@ -17,3 +17,4 @@ samsung-bluesky-7000-cfx-c100d | https://www.coupang.com/np/search?q=CFX-C100D
 lg-water-purifier-precarbon-composite-filter-agm74129001 | https://www.coupang.com/np/search?q=AGM74129001
 lg-heavy-metal-7-filter-agm75449901 | https://www.coupang.com/np/search?q=AGM75449901
 lg-water-purifier-uf-composite-filter-agm74129101 | https://www.coupang.com/np/search?q=AGM74129101
+lg-water-purifier-sediment-filter-agm75491801 | https://www.coupang.com/np/search?q=AGM75491801
