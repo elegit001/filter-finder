@@ -164,7 +164,7 @@ ${cBrands.map((b) => `<h2><a href="/brand/${brandSlug(b)}/">${esc(b)}</a></h2><u
 <p class="small">다른 종류: ${categories.filter((x) => x !== c).map((x) => `<a href="/category/${catSlug(x)}/">${esc(x)}</a>`).join(" · ")}</p>`,
   }));
 }
-const recent = [...filters].sort((a, b) => (b.verified || "").localeCompare(a.verified || "")).slice(0, 5);
+const recent = [...filters].sort((a, b) => (b.verified || "").localeCompare(a.verified || "")).slice(0, 6);
 write("/", layout({
   title: cfg.siteName, desc: `${cfg.tagline}. 제조사 공식 자료로 확인한 호환 모델 목록과 가격을 정리합니다.`, pathName: "/",
   body: `<section class="hero"><h1>모델명만 넣으면, 맞는 필터를 알려드려요</h1>
@@ -172,9 +172,12 @@ write("/", layout({
 <input id="q" type="search" placeholder="모델명 입력" autocomplete="off" aria-label="모델명 검색">
 <div id="res" aria-live="polite"></div>
 <p class="small">모델명을 모르겠다면 <a href="/guide/find-model-number/">모델명 찾는 법</a>을 보세요.</p></section>
+<h2>종류별로 보기</h2>
 <nav class="cats" aria-label="종류별 보기">${categories.map((c) => `<a href="/category/${catSlug(c)}/">${esc(c)} <span>${filters.filter((f) => f.category === c).length}</span></a>`).join("")}</nav>
+<h2>브랜드별로 보기</h2>
+<nav class="cats" aria-label="브랜드별 보기">${brands.map((b) => `<a href="/brand/${brandSlug(b)}/">${esc(b)} <span>${filters.filter((f) => f.brand === b).length}</span></a>`).join("")}</nav>
 <h2>최근 추가·확인한 필터</h2><ul class="cards">${recent.map(card).join("")}</ul>
-${brands.map((b) => `<h2><a href="/brand/${brandSlug(b)}/">${esc(b)}</a></h2><ul class="cards">${filters.filter((f) => f.brand === b).map(card).join("")}</ul>`).join("")}
+<p class="small">필터 ${filters.length}종 전체는 위 종류별·브랜드별 페이지에서 볼 수 있습니다.</p>
 <h2>가이드</h2><ul class="cards">${guides.map((g) => `<li><a href="/guide/${g.slug}/"><strong>${esc(g.title)}</strong></a></li>`).join("")}</ul>
 <script src="/search.js" defer></script>`,
 }));
