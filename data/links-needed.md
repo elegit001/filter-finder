@@ -19,3 +19,4 @@ lg-heavy-metal-7-filter-agm75449901 | https://www.coupang.com/np/search?q=AGM754
 lg-water-purifier-uf-composite-filter-agm74129101 | https://www.coupang.com/np/search?q=AGM74129101
 lg-water-purifier-sediment-filter-agm75491801 | https://www.coupang.com/np/search?q=AGM75491801
 philips-sonicare-a3-premium-all-in-one-hx9092 | https://www.coupang.com/np/search?q=HX9092
+philips-sonicare-g3-premium-gum-care-hx9058 | https://www.coupang.com/np/search?q=HX9058
