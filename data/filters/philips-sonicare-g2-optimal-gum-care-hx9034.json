@@ -1,0 +1,62 @@
+{
+  "slug": "philips-sonicare-g2-optimal-gum-care-hx9034",
+  "brand": "필립스",
+  "category": "전동칫솔",
+  "name": "필립스 소닉케어 G2 옵티멀 잇몸케어 칫솔모 (스탠다드형, 4개입)",
+  "partNumber": "HX9034/67",
+  "officialCode": null,
+  "priceKRW": null,
+  "priceNote": null,
+  "interval": "3개월",
+  "models": [
+    "2 시리즈 플라그 예방",
+    "2 시리즈 플라그 디펜스 (2 Series plaque defense)",
+    "3 시리즈 잇몸케어 (3 Series gum health)",
+    "다이아몬드클린 (DiamondClean)",
+    "다이아몬드클린 스마트 (DiamondClean Smart)",
+    "이지클린 (EasyClean)",
+    "에센스+ (Essence+)",
+    "플렉스케어 (FlexCare)",
+    "플렉스케어 플래티넘 (FlexCare Platinum)",
+    "플렉스케어 플래티넘 커넥티드 (FlexCare Platinum Connected)",
+    "플렉스케어+ (FlexCare+)",
+    "소닉케어 키즈 (Sonicare for Kids)",
+    "헬시화이트 (HealthyWhite)",
+    "헬시화이트 플러스 (HealthyWhite+)",
+    "PowerUp",
+    "프로텍티브클린 (ProtectiveClean)"
+  ],
+  "modelsComplete": true,
+  "officialCount": null,
+  "source": {
+    "name": "필립스 공식 제품 설명서(한국어, 2023-04-24 발행)",
+    "url": "https://www.documents.philips.com/assets/20211214/89646aae133c4e128efcadfe013a4868.pdf"
+  },
+  "summary": "필립스 소닉케어 G2 옵티멀 잇몸케어 스탠다드형 칫솔모 4개입(HX9034/67, 옛 이름 프로리절트 잇몸 케어)입니다. 필립스 공식 자료는 권장 교체 시기를 3개월로 적고, 소닉케어 16개 제품 라인에 쓸 수 있다고 안내합니다.",
+  "related": [
+    "philips-sonicare-g3-premium-gum-care-hx9058",
+    "philips-sonicare-c2-optimal-plaque-defense-hx9024",
+    "philips-sonicare-c3-premium-plaque-defense-hx9043"
+  ],
+  "notes": [
+    "공식 자료의 호환 목록은 본체 모델 번호가 아니라 제품 라인(시리즈) 이름으로 적혀 있습니다. 내 칫솔 본체의 제품명을 확인해 비교하세요.",
+    "공식 자료에는 '필립스 원 및 에센스를 제외한 모든 필립스 소닉케어 칫솔 핸들과 호환됩니다'라는 문장이 있습니다. 필립스 원과 에센스(에센스+ 아님) 본체에는 쓸 수 없습니다.",
+    "이 칫솔모의 예전 이름은 '프로리절트 잇몸 케어'라고 공식 자료에 적혀 있습니다.",
+    "BrushSync 모드 페어링은 BrushSync를 지원하는 본체에서만 된다고 공식 자료에 적혀 있습니다.",
+    "공식 자료 기준 이 제품(HX9034/67)에는 칫솔모 4개가 들어 있습니다.",
+    "공식 자료에 가격은 나와 있지 않아 비워 두었습니다."
+  ],
+  "verified": "2026-12-18",
+  "care": {
+    "when": [
+      "공식 자료의 권장 교체 시기는 3개월입니다.",
+      "칫솔모의 파란색 부분이 흰색으로 변하면 새 칫솔모로 교체할 시기라고 공식 자료에 적혀 있습니다.",
+      "BrushSync 기능이 있는 스마트 칫솔은 양치 빈도와 사용 강도를 추적해 교체 시기가 가까워지면 알려 준다고 공식 자료에 적혀 있습니다."
+    ],
+    "source": {
+      "name": "필립스 공식 제품 설명서(한국어)",
+      "url": "https://www.documents.philips.com/assets/20211214/89646aae133c4e128efcadfe013a4868.pdf"
+    },
+    "verified": "2026-12-18"
+  }
+}

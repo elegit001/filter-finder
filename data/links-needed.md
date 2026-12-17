@@ -22,3 +22,4 @@ philips-sonicare-a3-premium-all-in-one-hx9092 | https://www.coupang.com/np/searc
 philips-sonicare-g3-premium-gum-care-hx9058 | https://www.coupang.com/np/search?q=HX9058
 philips-sonicare-c3-premium-plaque-defense-hx9043 | https://www.coupang.com/np/search?q=HX9043
 philips-sonicare-c2-optimal-plaque-defense-hx9024 | https://www.coupang.com/np/search?q=HX9024
+philips-sonicare-g2-optimal-gum-care-hx9034 | https://www.coupang.com/np/search?q=HX9034
