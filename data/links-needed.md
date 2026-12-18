@@ -23,3 +23,4 @@ philips-sonicare-g3-premium-gum-care-hx9058 | https://www.coupang.com/np/search?
 philips-sonicare-c3-premium-plaque-defense-hx9043 | https://www.coupang.com/np/search?q=HX9043
 philips-sonicare-c2-optimal-plaque-defense-hx9024 | https://www.coupang.com/np/search?q=HX9024
 philips-sonicare-g2-optimal-gum-care-hx9034 | https://www.coupang.com/np/search?q=HX9034
+philips-sonicare-w2-optimal-white-hx6068 | https://www.coupang.com/np/search?q=HX6068
