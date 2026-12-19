@@ -43,7 +43,7 @@ function layout({ title, desc, pathName, body, jsonld }) {
 <meta property="og:type" content="website"><meta property="og:url" content="${esc(url(pathName))}">
 <link rel="stylesheet" href="/style.css">
 ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">` : ""}${cfg.naverVerification ? `<meta name="naver-site-verification" content="${esc(cfg.naverVerification)}">` : ""}
-${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
+${[jsonld].flat().filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("")}
 </head><body>
 <header><a class="logo" href="/">${esc(cfg.siteName)}</a><span class="tag">${esc(cfg.tagline)}</span></header>
 <main>${body}</main>
@@ -89,11 +89,28 @@ for (const f of filters) {
 ${c.when?.length ? `<h3>교체 시기 확인</h3><ul>${c.when.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
 ${c.steps?.length ? `<h3>교체 방법</h3><ol>${c.steps.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>` : `<p class="note">공식 자료에 단계별 교체 방법이 없어 적지 않았습니다. 제품 사용 설명서를 참고하세요.</p>`}
 ${c.source ? `<p class="note">출처: <a href="${esc(c.source.url)}" rel="noopener" target="_blank">${esc(c.source.name)}</a> (${esc(c.verified || f.verified)} 확인)</p>` : ""}`;
+  // 자주 묻는 질문: 이 파일에 적힌 공식 확인 사실로만 답한다 (없는 정보는 없다고 답함)
+  const label = f.partNumber || f.name;
+  const unit = f.category === "전동칫솔" ? "제품 라인" : "모델";
+  const preview = f.models.slice(0, 5).join(", ") + (f.models.length > 5 ? " 등" : "");
+  const faq = [
+    [`${label}는 어떤 ${unit}에 맞나요?`, f.models.length
+      ? `${f.source.name} 기준 ${f.models.length}개 ${unit}에 맞습니다(${preview}). 전체 목록은 이 페이지의 '호환 모델'에 있습니다.`
+      : `공식 페이지에 호환 ${unit}이 올라 있지만 아직 이 페이지에 옮기지 못했습니다. 출처의 공식 페이지에서 확인하세요.`],
+    [`${label} 교체 주기는 얼마인가요?`, f.interval
+      ? `제조사 공식 자료의 권장 교체 주기는 ${f.interval}입니다.`
+      : `공식 자료에 권장 교체 주기가 적혀 있지 않습니다. 제품 사용 설명서나 제품의 필터 알림을 참고하세요.`],
+    f.priceKRW && [`${label} 공식 가격은 얼마인가요?`, `${f.verified} 확인 기준 ${f.source.name}의 가격은 ${won(f.priceKRW)}입니다. 가격은 바뀔 수 있습니다.`],
+    [`내 ${unit}이 목록에 없으면 어떻게 하나요?`, `이 페이지는 공식 자료에 적힌 ${unit}만 옮겼고, 추측으로 넣지 않았습니다. 목록에 없다면 이 필터가 맞는다고 확인되지 않은 것이니, 첫 화면에서 모델명을 검색하거나 제조사에 문의하세요.`],
+  ].filter(Boolean);
+  const faqHtml = `<h2>자주 묻는 질문</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl>`;
+  const faqLd = { "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
   const rel = (f.related || []).filter((s) => bySlug[s]).map((s) => `<li><a href="/filter/${s}/">${esc(bySlug[s].name)}</a></li>`).join("");
   const title = `${f.name}${f.partNumber ? ` (${f.partNumber})` : ""} 호환 모델·가격`;
   const desc = `${f.summary} 공식 자료로 확인한 호환 모델 목록${f.priceKRW ? "과 가격" : ""}을 정리했습니다.`;
   write(p, layout({
-    title, desc, pathName: p, jsonld: crumbs([["홈", "/"], [f.brand, `/brand/${brandSlug(f.brand)}/`], [f.name, p]]),
+    title, desc, pathName: p, jsonld: [crumbs([["홈", "/"], [f.brand, `/brand/${brandSlug(f.brand)}/`], [f.name, p]]), faqLd],
     body: `<nav class="bc"><a href="/">홈</a> › <a href="/brand/${brandSlug(f.brand)}/">${esc(f.brand)}</a> › <a href="/category/${catSlug(f.category)}/">${esc(f.category)}</a></nav>
 <h1>${esc(title)}</h1><p class="lead">${esc(f.summary)}</p>
 <dl class="facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
@@ -102,6 +119,7 @@ ${f.priceNote ? `<p class="note">${esc(f.priceNote)}</p>` : ""}
 <h2>알아두면 좋은 점</h2><ul>${f.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>
 <h2>호환 모델</h2>${modelsHtml}
 ${careHtml}
+${faqHtml}
 <h2>출처</h2><p><a href="${esc(f.source.url)}" rel="noopener" target="_blank">${esc(f.source.name)}</a> (${esc(f.verified)} 확인)</p>
 ${rel ? `<h2>함께 보는 필터</h2><ul>${rel}</ul>` : ""}`,
   }));
