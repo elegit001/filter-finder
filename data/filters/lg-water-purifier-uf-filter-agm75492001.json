@@ -1,0 +1,36 @@
+{
+  "slug": "lg-water-purifier-uf-filter-agm75492001",
+  "brand": "LG",
+  "category": "정수기",
+  "name": "LG 정수기 UF 필터",
+  "partNumber": "AGM75492001",
+  "officialCode": "AGM75492001",
+  "priceKRW": 67500,
+  "priceNote": "LG전자 공식몰 정상가 67,500원, 회원할인가 64,100원(회원 전용 할인 3,400원) (확인일 기준)",
+  "interval": null,
+  "models": [
+    "WS400GW",
+    "WS501SW",
+    "WS502SW"
+  ],
+  "modelsComplete": true,
+  "officialCount": 3,
+  "source": {
+    "name": "LG전자 공식몰 케어용품 페이지",
+    "url": "https://www.lge.co.kr/care-accessories/water-purifier/agm75492001"
+  },
+  "summary": "LG 정수기 WS400GW·WS501SW·WS502SW 모델에 쓰는 UF 필터입니다. LG전자 공식몰 케어용품에서 판매합니다.",
+  "related": [
+    "lg-water-purifier-pre-carbon-block-plus-filter-agm75491901",
+    "lg-water-purifier-sediment-filter-agm75491801",
+    "lg-water-purifier-uf-composite-filter-agm74129101"
+  ],
+  "notes": [
+    "공식 페이지 기준 사용 가능 모델은 WS400GW(.AKOR), WS501SW(.AKOR), WS502SW(.AKOR) 3개입니다. 내 제품 라벨의 모델명이 글자 하나까지 같은지 확인하세요.",
+    "이름이 비슷한 UF 컴퍼지트 필터(AGM74129101)와는 사용 가능 모델이 겹치지 않습니다.",
+    "사용 가능 모델 3개는 프리 카본 블록 필터 플러스(AGM75491901)와 같습니다. WS501SW는 세디먼트 필터(AGM75491801)도 함께 씁니다.",
+    "공식 페이지에는 권장 교체 주기와 필터 기능 설명이 적혀 있지 않습니다.",
+    "공식몰 기준 한 번에 최대 10개까지 구매할 수 있습니다."
+  ],
+  "verified": "2026-12-22"
+}

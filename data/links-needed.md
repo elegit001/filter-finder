@@ -25,3 +25,4 @@ philips-sonicare-c2-optimal-plaque-defense-hx9024 | https://www.coupang.com/np/s
 philips-sonicare-g2-optimal-gum-care-hx9034 | https://www.coupang.com/np/search?q=HX9034
 philips-sonicare-w2-optimal-white-hx6068 | https://www.coupang.com/np/search?q=HX6068
 lg-water-purifier-pre-carbon-block-plus-filter-agm75491901 | https://www.coupang.com/np/search?q=AGM75491901
+lg-water-purifier-uf-filter-agm75492001 | https://www.coupang.com/np/search?q=AGM75492001
