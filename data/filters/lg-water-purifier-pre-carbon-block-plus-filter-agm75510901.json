@@ -1,0 +1,43 @@
+{
+  "slug": "lg-water-purifier-pre-carbon-block-plus-filter-agm75510901",
+  "brand": "LG",
+  "category": "정수기",
+  "name": "LG 정수기 프리 카본 블록 필터 플러스 (WD30·WD50 계열용)",
+  "partNumber": "AGM75510901",
+  "officialCode": "AGM75510901",
+  "priceKRW": 23000,
+  "priceNote": "LG전자 공식몰 정상가 23,000원, 회원할인가 21,800원(회원 전용 할인 1,200원) (확인일 기준)",
+  "interval": "6개월",
+  "models": [
+    "WD301GB",
+    "WD301GW",
+    "WD302GB",
+    "WD302GW",
+    "WD303GW",
+    "WD501GB",
+    "WD501GW",
+    "WD502GB",
+    "WD502GW",
+    "WD503GW"
+  ],
+  "modelsComplete": true,
+  "officialCount": 12,
+  "source": {
+    "name": "LG전자 공식몰 케어용품 페이지",
+    "url": "https://www.lge.co.kr/care-accessories/water-purifier/agm75510901"
+  },
+  "summary": "LG 정수기 WD301G·WD302G·WD303G·WD501G·WD502G·WD503G 계열 10개 모델에 쓰는 프리 카본 블록 필터 플러스입니다. LG전자 공식몰 기준 권장 교체 주기는 6개월입니다.",
+  "related": [
+    "lg-water-purifier-pre-carbon-block-plus-filter-agm75491901",
+    "lg-water-purifier-uf-filter-agm75492001",
+    "lg-water-purifier-precarbon-composite-filter-agm74129001"
+  ],
+  "notes": [
+    "공식 페이지의 사용 가능 모델은 12개입니다. WD301GW와 WD501GW는 판매 코드가 2개씩(.AKOR, .BWHGDV1) 있어 모델명으로는 10개입니다. 내 제품 라벨의 모델명이 글자 하나까지 같은지 확인하세요.",
+    "WD303G와 WD503G는 공식 목록에 GW로 끝나는 모델만 있습니다. GB로 끝나는 모델은 목록에 없습니다.",
+    "이름이 똑같은 다른 필터(AGM75491901)가 있습니다. 그 필터는 WS400GW·WS501SW·WS502SW용이고 사용 가능 모델이 겹치지 않으니, 주문 전에 부품 코드를 확인하세요.",
+    "공식 페이지에 적힌 크기는 지름 6.1cm, 세로 22.3cm이고, 필터 1개 구성입니다.",
+    "공식몰 기준 한 번에 최대 10개까지 구매할 수 있습니다."
+  ],
+  "verified": "2026-12-23"
+}
