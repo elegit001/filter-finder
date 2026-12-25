@@ -1,0 +1,37 @@
+{
+  "slug": "lg-water-purifier-post-carbon-block-filter-agm75571701",
+  "brand": "LG",
+  "category": "정수기",
+  "name": "LG 정수기 포스트 카본 블록 필터",
+  "partNumber": "AGM75571701",
+  "officialCode": "AGM75571701",
+  "priceKRW": 20000,
+  "priceNote": "LG전자 공식몰 정상가 20,000원, 회원할인가 19,000원(회원 전용 할인 1,000원) (확인일 기준)",
+  "interval": "1년 6개월",
+  "models": [
+    "WS400GW",
+    "WS501SW",
+    "WS502SW"
+  ],
+  "modelsComplete": true,
+  "officialCount": 3,
+  "source": {
+    "name": "LG전자 공식몰 케어용품 페이지",
+    "url": "https://www.lge.co.kr/care-accessories/water-purifier/agm75571701"
+  },
+  "summary": "LG 정수기 WS400GW·WS501SW·WS502SW 모델에 쓰는 포스트 카본 블록 필터입니다. LG전자 공식몰 기준 권장 교체 주기는 1년 6개월입니다.",
+  "related": [
+    "lg-water-purifier-pre-carbon-block-plus-filter-agm75491901",
+    "lg-water-purifier-uf-filter-agm75492001",
+    "lg-water-purifier-sediment-filter-agm75491801",
+    "lg-water-purifier-post-carbon-plus-filter-agm75511101"
+  ],
+  "notes": [
+    "공식 페이지 기준 사용 가능 모델은 WS400GW(.AKOR), WS501SW(.AKOR), WS502SW(.AKOR) 3개입니다. 내 제품 라벨의 모델명이 글자 하나까지 같은지 확인하세요.",
+    "사용 가능 모델 3개는 프리 카본 블록 필터 플러스(AGM75491901), UF 필터(AGM75492001)와 같습니다. 서로 다른 필터이니 주문 전에 부품 코드를 확인하세요.",
+    "이름이 비슷한 포스트 카본 필터 플러스(AGM75511101)는 WD30·WD50 계열용이고 사용 가능 모델이 겹치지 않습니다.",
+    "공식 페이지에 적힌 크기는 지름 6.5cm, 세로 30cm이고, 필터 1개 구성입니다.",
+    "공식몰 기준 한 번에 최대 10개까지 구매할 수 있습니다."
+  ],
+  "verified": "2026-12-26"
+}
