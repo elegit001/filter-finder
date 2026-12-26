@@ -67,6 +67,14 @@ fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(root, "static"), out, { recursive: true });
 
+const modelKey = (m) => m.toUpperCase().replace(/\s+/g, "");
+function sharedFilters(f) {
+  return filters.filter((o) => o !== f).map((o) => {
+    const keys = new Set(o.models.map(modelKey));
+    return { o, common: f.models.filter((m) => keys.has(modelKey(m))) };
+  }).filter((x) => x.common.length).sort((a, b) => b.common.length - a.common.length);
+}
+
 // 필터 페이지
 for (const f of filters) {
   const p = `/filter/${f.slug}/`;
@@ -106,7 +114,15 @@ ${c.source ? `<p class="note">출처: <a href="${esc(c.source.url)}" rel="noopen
   const faqHtml = `<h2>자주 묻는 질문</h2><dl class="faq">${faq.map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}</dl>`;
   const faqLd = { "@context": "https://schema.org", "@type": "FAQPage",
     mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
-  const rel = (f.related || []).filter((s) => bySlug[s]).map((s) => `<li><a href="/filter/${s}/">${esc(bySlug[s].name)}</a></li>`).join("");
+  // 같은 모델에 맞는 다른 소모품: 각 필터 공식 목록에 똑같이 적힌 모델명만 센다
+  const shared = sharedFilters(f);
+  const sharedHtml = shared.length
+    ? `<h2>같은 모델에 맞는 다른 소모품</h2>
+<p>각 필터의 공식 호환 목록에 똑같이 적힌 모델명만 비교했습니다. 목록에 함께 있다고 해서 서로 바꿔 끼울 수 있다는 뜻은 아닙니다.</p>
+<ul class="shared">${shared.map(({ o, common }) => `<li><a href="/filter/${o.slug}/">${esc(o.name)}${o.partNumber ? ` (${esc(o.partNumber)})` : ""}</a><br><span>${f.models.length === 1 ? "같은 모델" : common.length === f.models.length ? `이 페이지 모델 ${f.models.length}개 전부` : `겹치는 모델 ${common.length}개`}: ${esc(common.slice(0, 3).join(", "))}${common.length > 3 ? " 등" : ""} · ${o.interval ? `권장 교체 주기 ${esc(o.interval)}` : "교체 주기는 확인된 공식 정보 없음"}</span></li>`).join("")}</ul>`
+    : "";
+  const sharedSlugs = new Set(shared.map(({ o }) => o.slug));
+  const rel = (f.related || []).filter((s) => bySlug[s] && !sharedSlugs.has(s)).map((s) => `<li><a href="/filter/${s}/">${esc(bySlug[s].name)}</a></li>`).join("");
   const title = `${f.name}${f.partNumber ? ` (${f.partNumber})` : ""} 호환 모델·가격`;
   const desc = `${f.summary} 공식 자료로 확인한 호환 모델 목록${f.priceKRW ? "과 가격" : ""}을 정리했습니다.`;
   write(p, layout({
@@ -118,6 +134,7 @@ ${f.priceNote ? `<p class="note">${esc(f.priceNote)}</p>` : ""}
 <div class="buy">${buyLinks(f)}</div>
 <h2>알아두면 좋은 점</h2><ul>${f.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>
 <h2>호환 모델</h2>${modelsHtml}
+${sharedHtml}
 ${careHtml}
 ${faqHtml}
 <h2>출처</h2><p><a href="${esc(f.source.url)}" rel="noopener" target="_blank">${esc(f.source.name)}</a> (${esc(f.verified)} 확인)</p>
@@ -147,7 +164,7 @@ write("/about/", layout({
 
 // 검색 색인: 모델명 → 필터
 const index = {};
-for (const f of filters) for (const m of f.models) (index[m.toUpperCase().replace(/\s+/g, "")] ||= []).push(f.slug);
+for (const f of filters) for (const m of f.models) (index[modelKey(m)] ||= []).push(f.slug);
 const meta = Object.fromEntries(filters.map((f) => [f.slug, { n: f.name, p: f.partNumber, b: f.brand }]));
 fs.writeFileSync(path.join(out, "search-index.json"), JSON.stringify({ index, meta }));
 
