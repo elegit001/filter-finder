@@ -30,3 +30,4 @@ lg-water-purifier-pre-carbon-block-plus-filter-agm75510901 | https://www.coupang
 lg-water-purifier-post-carbon-plus-filter-agm75511101 | https://www.coupang.com/np/search?q=AGM75511101
 lg-water-purifier-uf-plus-filter-agm75511001 | https://www.coupang.com/np/search?q=AGM75511001
 lg-water-purifier-post-carbon-block-filter-agm75571701 | https://www.coupang.com/np/search?q=AGM75571701
+lg-water-purifier-post-carbon-block-filter-agm73809503 | https://www.coupang.com/np/search?q=AGM73809503
