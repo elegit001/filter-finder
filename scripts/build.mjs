@@ -87,7 +87,7 @@ for (const f of filters) {
     ["확인일", f.verified],
   ].filter(Boolean);
   const modelsHtml = f.models.length
-    ? `<p>${f.officialCount ? `공식 페이지에는 색상·지역 표기를 포함해 ${f.officialCount}개 모델이 올라 있습니다. 아래는 점(.) 뒤 접미사를 뺀 ${f.models.length}개 모델명입니다.` : `공식 자료에 적힌 호환 모델 ${f.models.length}개입니다.`} <kbd>Ctrl+F</kbd>로 내 모델명을 찾아보세요.</p>
+    ? `<p>${f.officialCount ? `공식 페이지에는 색상·지역 표기를 포함해 ${f.officialCount}개 모델이 올라 있습니다. 아래는 점(.) 뒤 접미사를 뺀 ${f.models.length}개 모델명입니다.` : f.modelsComplete === false ? `공식 자료에서 확인한 시리즈·모델 ${f.models.length}개이며, 전체 목록은 아닙니다. 여기 없으면 출처의 공식 페이지에서 확인하세요.` : `공식 자료에 적힌 호환 모델 ${f.models.length}개입니다.`} <kbd>Ctrl+F</kbd>로 내 모델명을 찾아보세요.</p>
 <ul class="models">${f.models.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
     : `<p>공식 페이지에 ${f.officialCount ? f.officialCount + "개 " : ""}모델이 올라 있지만 아직 전체 목록을 옮기지 못했습니다. <a href="${esc(f.source.url)}" rel="noopener" target="_blank">공식 페이지</a>에서 내 모델명을 확인하세요.</p>`;
   // 교체 주기·교체 방법: 공식 자료에 적힌 것만 (data의 interval, care 필드)
@@ -99,11 +99,11 @@ ${c.steps?.length ? `<h3>교체 방법</h3><ol>${c.steps.map((t) => `<li>${esc(t
 ${c.source ? `<p class="note">출처: <a href="${esc(c.source.url)}" rel="noopener" target="_blank">${esc(c.source.name)}</a> (${esc(c.verified || f.verified)} 확인)</p>` : ""}`;
   // 자주 묻는 질문: 이 파일에 적힌 공식 확인 사실로만 답한다 (없는 정보는 없다고 답함)
   const label = f.partNumber || f.name;
-  const unit = f.category === "전동칫솔" ? "제품 라인" : "모델";
+  const unit = f.category === "전동칫솔" ? "제품 라인" : f.category === "면도기" ? "시리즈·모델" : "모델";
   const preview = f.models.slice(0, 5).join(", ") + (f.models.length > 5 ? " 등" : "");
   const faq = [
     [`${label}는 어떤 ${unit}에 맞나요?`, f.models.length
-      ? `${f.source.name} 기준 ${f.models.length}개 ${unit}에 맞습니다(${preview}). 전체 목록은 이 페이지의 '호환 모델'에 있습니다.`
+      ? `${f.source.name} 기준 ${f.models.length}개 ${unit}에 맞습니다(${preview}). ${f.modelsComplete === false ? "공식 전체 목록은 아니며, 확인한 항목은" : "전체 목록은"} 이 페이지의 '호환 모델'에 있습니다.`
       : `공식 페이지에 호환 ${unit}이 올라 있지만 아직 이 페이지에 옮기지 못했습니다. 출처의 공식 페이지에서 확인하세요.`],
     [`${label} 교체 주기는 얼마인가요?`, f.interval
       ? `제조사 공식 자료의 권장 교체 주기는 ${f.interval}입니다.`
