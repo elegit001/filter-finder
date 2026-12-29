@@ -32,3 +32,4 @@ lg-water-purifier-uf-plus-filter-agm75511001 | https://www.coupang.com/np/search
 lg-water-purifier-post-carbon-block-filter-agm75571701 | https://www.coupang.com/np/search?q=AGM75571701
 lg-water-purifier-post-carbon-block-filter-agm73809503 | https://www.coupang.com/np/search?q=AGM73809503
 philips-shaver-sh91-replacement-heads | https://www.coupang.com/np/search?q=SH91%2F51
+philips-shaver-sh71-replacement-heads | https://www.coupang.com/np/search?q=SH71%2F51
