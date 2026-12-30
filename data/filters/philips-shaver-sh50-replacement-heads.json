@@ -1,0 +1,50 @@
+{
+  "slug": "philips-shaver-sh50-replacement-heads",
+  "brand": "필립스",
+  "category": "면도기",
+  "name": "필립스 SH50 쉐이빙 헤드 (교체용 면도날, 3개입)",
+  "partNumber": "SH50/51",
+  "officialCode": null,
+  "priceKRW": null,
+  "priceNote": null,
+  "interval": "24개월",
+  "models": [
+    "S5000 시리즈 (둥근 형태)",
+    "S6000 시리즈 (둥근 형태)"
+  ],
+  "modelsComplete": true,
+  "officialCount": null,
+  "source": {
+    "name": "필립스 공식 제품 설명서(한국어, 2025-03-05 발행)",
+    "url": "https://www.documents.philips.com/assets/20231104/450b3bb3a7034bf39cb5b0b000cedc14.pdf"
+  },
+  "summary": "필립스 면도기 S5000·S6000 시리즈 중 둥근 형태에 쓰는 교체용 쉐이빙 헤드 SH50/51입니다. 한 상자에 헤드 3개가 들어 있고, 필립스 공식 자료의 권장 교체 주기는 24개월입니다.",
+  "related": [
+    "philips-shaver-sh71-replacement-heads",
+    "philips-shaver-sh91-replacement-heads"
+  ],
+  "notes": [
+    "공식 자료는 대상을 시리즈 2개와 헤드 모양(둥근 형태)으로만 안내합니다. 개별 제품 번호는 적혀 있지 않아 옮기지 않았습니다.",
+    "같은 S5000 시리즈라도 각진 형태는 필립스 공식 비교 페이지에서 SH71/51의 대상으로 적혀 있습니다. 시리즈 이름만 보고 고르지 말고 헤드 모양을 확인하세요.",
+    "공식 비교 페이지에는 SH30/51도 S5000 둥근 형태에 적합하다고 적혀 있습니다. 공식 자료는 면도기 손잡이 뒷면을 보고 맞는 교체용 헤드를 확인하라고 안내합니다.",
+    "공식 자료에 가격은 나와 있지 않아 비워 두었습니다."
+  ],
+  "verified": "2026-12-31",
+  "care": {
+    "when": [
+      "공식 자료는 24개월에 한 번 쉐이빙 헤드를 교체하라고 안내합니다."
+    ],
+    "steps": [
+      "'열림' 버튼을 눌러 면도기를 엽니다.",
+      "잠금 링을 시계 반대 방향으로 돌려 뺍니다.",
+      "기존 헤드를 꺼내고, 위치가 정확히 맞도록 새 헤드를 넣습니다.",
+      "잠금 링을 다시 끼우고 시계 방향으로 돌려 고정합니다.",
+      "딸깍 소리가 나도록 쉐이빙 헤드를 닫습니다."
+    ],
+    "source": {
+      "name": "필립스 공식 제품 설명서(한국어, 2025-03-05 발행)",
+      "url": "https://www.documents.philips.com/assets/20231104/450b3bb3a7034bf39cb5b0b000cedc14.pdf"
+    },
+    "verified": "2026-12-31"
+  }
+}
