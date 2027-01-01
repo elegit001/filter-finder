@@ -1,0 +1,48 @@
+{
+  "slug": "lg-water-purifier-sediment-pre-carbon-filter-agm73809307",
+  "brand": "LG",
+  "category": "정수기",
+  "name": "LG 정수기 세디먼트 프리 카본 필터",
+  "partNumber": "AGM73809307",
+  "officialCode": "AGM73809307",
+  "priceKRW": 42500,
+  "priceNote": "LG전자 공식몰 정상가 42,500원, 회원할인가 40,300원(회원 전용 할인 2,200원) (확인일 기준)",
+  "interval": "6개월",
+  "models": [
+    "WCD71RB1R",
+    "WHD71RB4RP",
+    "WHD71RW4RP"
+  ],
+  "modelsComplete": true,
+  "officialCount": 7,
+  "source": {
+    "name": "LG전자 공식몰 케어용품 페이지",
+    "url": "https://www.lge.co.kr/care-accessories/water-purifier/agm73809307"
+  },
+  "summary": "LG 정수기 WCD71RB1R·WHD71RB4RP·WHD71RW4RP 모델에 쓰는 세디먼트 프리 카본 필터입니다. LG전자 공식몰 기준 권장 교체 주기는 6개월입니다.",
+  "related": [
+    "lg-water-purifier-post-carbon-block-filter-agm73809503",
+    "lg-water-purifier-sediment-filter-agm75491801"
+  ],
+  "notes": [
+    "공식 페이지의 사용 가능 모델은 판매 코드까지 구분해 7개이고, 모델명으로는 3개입니다: WCD71RB1R(.AKOR), WHD71RB4RP(.ABKPELF, .ABKQEIL), WHD71RW4RP(.AWHPELF, .AWHPGSA, .AWHPLTK, .AWHQEIL). 내 제품 라벨의 모델명이 글자 하나까지 같은지 확인하세요.",
+    "같은 모델에 쓰는 포스트 카본블록 필터(AGM73809503)는 권장 교체 주기가 1년 6개월로 다르고, 공식 페이지에 적힌 크기는 지름 6cm, 세로 20cm로 같습니다. 주문 전에 부품 코드를 확인하세요.",
+    "이름이 비슷한 세디먼트 필터(AGM75491801)는 WS501SW용이고 사용 가능 모델이 겹치지 않습니다.",
+    "공식 페이지에 적힌 크기는 지름 6cm, 세로 20cm이고, 필터 1개 구성입니다.",
+    "공식몰 기준 한 번에 최대 10개까지 구매할 수 있습니다."
+  ],
+  "care": {
+    "steps": [
+      "원수 공급 밸브를 잠그고 저장 탱크 안의 물을 완전히 빼냅니다.",
+      "물받이를 당겨 분리한 뒤, 레버를 올리고 필터 커버를 분리합니다.",
+      "교체할 필터를 세척한 후 교체합니다.",
+      "필터 커버를 윗부분의 홈에 맞추고 위로 올려 끼우면서 닫습니다. 자세한 방법은 보유한 모델의 제품 사용설명서를 참고하세요."
+    ],
+    "source": {
+      "name": "LG전자 공식몰 상품 페이지",
+      "url": "https://www.lge.co.kr/product/care-accessories/water-purifier/agm73809307"
+    },
+    "verified": "2027-01-02"
+  },
+  "verified": "2027-01-02"
+}
