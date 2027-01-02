@@ -165,7 +165,7 @@ write("/about/", layout({
 // 검색 색인: 모델명 → 필터
 const index = {};
 for (const f of filters) for (const m of f.models) (index[modelKey(m)] ||= []).push(f.slug);
-const meta = Object.fromEntries(filters.map((f) => [f.slug, { n: f.name, p: f.partNumber, b: f.brand }]));
+const meta = Object.fromEntries(filters.map((f) => [f.slug, { n: f.name, p: f.partNumber, b: f.brand, c: f.category, ...(f.officialCode && f.officialCode !== f.partNumber ? { o: f.officialCode } : {}) }]));
 fs.writeFileSync(path.join(out, "search-index.json"), JSON.stringify({ index, meta }));
 
 // 홈
@@ -203,8 +203,8 @@ const recent = [...filters].sort((a, b) => (b.verified || "").localeCompare(a.ve
 write("/", layout({
   title: cfg.siteName, desc: `${cfg.tagline}. 제조사 공식 자료로 확인한 호환 모델 목록과 가격을 정리합니다.`, pathName: "/",
   body: `<section class="hero"><h1>모델명만 넣으면, 맞는 필터를 알려드려요</h1>
-<p>본체 라벨에 적힌 모델명(예: AS281DAW, AX40K3020GWD)을 입력하세요.</p>
-<input id="q" type="search" placeholder="모델명 입력" autocomplete="off" aria-label="모델명 검색">
+<p>본체 라벨에 적힌 모델명(예: AS281DAW, AX40K3020GWD)을 입력하세요. 쓰던 필터의 부품 코드(예: AGM75511001)나 이름으로도 찾을 수 있습니다.</p>
+<input id="q" type="search" placeholder="모델명 또는 부품 코드 입력" autocomplete="off" aria-label="모델명·부품 코드·필터 이름 검색">
 <div id="res" aria-live="polite"></div>
 <p class="small">모델명을 모르겠다면 <a href="/guide/find-model-number/">모델명 찾는 법</a>을 보세요.</p></section>
 <h2>종류별로 보기</h2>
